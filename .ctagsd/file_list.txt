@@ -1,0 +1,14 @@
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/test.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/starbase.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/ship.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/starbase.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/api.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/mission.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/menu.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/main.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/mission.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/data.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/src/api.c
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/test.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/ship.h
+/home/uoc/Downloads/fundamentos/Jabir/UOCEmpire/UOCEmpire/include/menu.h

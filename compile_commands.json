@@ -1,0 +1,57 @@
+[{
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/starbase.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/starbase.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/starbase.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/ship.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/ship.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/ship.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/mission.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/mission.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/mission.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/menu.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/menu.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/menu.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/test.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/test.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/test.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/ship.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/ship.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/ship.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/menu.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/menu.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/menu.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/api.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/api.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/api.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/test.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/test.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/test.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/mission.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/mission.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/mission.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/api.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/api.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/api.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/main.c",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/gcc -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/main.c -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/src/main.c.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/starbase.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/starbase.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/starbase.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/data.h",
+		"directory":	"/home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire",
+		"command":	"/usr/bin/g++ -c /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/data.h -o /home/sugar/Documents/classes/FP/UOCEmpire/UOCEmpire/include/data.h.o -target x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1 -I/usr/include/c++/15.2.1/x86_64-pc-linux-gnu -I/usr/include/c++/15.2.1/backward -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include -I/usr/local/include -I/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed -I/usr/include -I. -I. -I./include  -gdwarf-2  -O0  -Wall"
+	}]
